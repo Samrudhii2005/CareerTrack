@@ -225,7 +225,7 @@ The frontend was also manually tested for application creation, editing, deletio
 
 ### Applications List
 
-![Applications List](docs/screenshots/applications.png)
+![Applications List](docs/screenshots/application-list.png)
 
 ### Add Application
 
@@ -241,7 +241,8 @@ The frontend was also manually tested for application creation, editing, deletio
 
 ### Mobile View
 
-![Mobile View](docs/screenshots/mobile-view.png)
+![Mobile View]<img width="755" height="528" alt="mobile-view" src="https://github.com/user-attachments/assets/0e4d150a-2e2b-4ead-a457-31aa3c51dc6d" />
+
 
 ## AI Development Tool Usage – CodeZero
 
